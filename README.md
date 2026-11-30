@@ -1,26 +1,39 @@
-# Kitly
+<div align="center">
 
-direkjames's hub: every app in one place, at https://direkjames.github.io/.
+# Direk James
 
-## Adding or changing an app
+One page with my portfolios, projects and socials.
 
-Everything is in `assets/data.js`. Copy an entry, change it, and save. The comment at the top of that file explains each field.
+![Status](https://img.shields.io/badge/status-active-ff9f5a) ![Platform](https://img.shields.io/badge/platform-web-0b0a10)
 
-Apps with downloads read the repo's latest GitHub release, so there's nothing to change here when you publish a new version. Name the files so Kitly can find them:
+## About
 
-- Windows installer: `setup` in the name, ending in `.exe` (for example `Grabbit-Setup-1.1.2.exe`)
-- Windows portable: `portable` in the name, ending in `.exe`
-- Android: ending in `.apk`
+A link page that sends visitors to my creative portfolio, my tech portfolio, a few projects and my social accounts.
 
-## Screenshots
+</div>
 
-Put a screenshot in `assets/thumbs/` and add `thumb: "assets/thumbs/name.png"` to the app in `assets/data.js`. 1280 x 800 works best; keep each file under about 300 KB so the page stays quick. Apps without a screenshot show a placeholder.
+## Features
 
-## Files
+- Animated waves that react to the pointer
+- Links and Projects tabs
+- Email, Instagram, YouTube and TikTok buttons
+- A Discord button that copies the user name
+- Works on phones and computers, and stays still when motion is turned off
 
-- `index.html` – the home page
-- `kite.html` – the Kite suite page
-- `404.html` – shown for addresses that don't exist
-- `assets/data.js` – the app list
-- `assets/site.js` – builds the cards and reads GitHub releases
-- `assets/style.css` – the look
+## Getting started
+
+1. Serve the folder with any static web server and open it.
+2. Edit links in `index.html`.
+3. Run `node test.js` after editing.
+
+## Requirements
+
+A modern web browser.
+
+## Built with
+
+Plain HTML, CSS and JavaScript.
+
+## Status
+
+Active, at https://direkjames.github.io/
